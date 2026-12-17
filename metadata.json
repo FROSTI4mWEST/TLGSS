@@ -1,0 +1,6 @@
+{
+  "name": "Murialdo Montessori School",
+  "description": "Murialdo Montessori School located off Ejisu, Ashanti Region, Ghana — Crèche, Nursery, Kindergarten, and Primary education blending Montessori pedagogy with GES standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
